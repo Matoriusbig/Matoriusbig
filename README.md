@@ -20,8 +20,8 @@
 **About Me** 👨🏻‍💻 
 - Computer Engineer Student 💻 ️
 - Cybersecurity Certificate ⚡<br>
-- Location: Chile 🇨🇱< 
-- Feel free to reach me at 📧: <a href="mailto:@mgonzalez.tech"><strong>infosec@mgonzalez.tech</strong></a>
+- Chile 🇨🇱
+- Feel free to reach me at 📧: <a href="mailto:mgonzalez@proyectoluna.com"><strong>mgonzalez@proyectoluna.com</strong></a>
 
 <!--- Adding Tech Stack open Section -->
 
